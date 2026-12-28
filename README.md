@@ -4,12 +4,12 @@ A C++17 terminal application for practicing banking workflows with fictional cus
 
 ## What you can do
 
-- **Customer** — Register and sign in with an email address, edit your profile, change your password, and open, inspect or close savings and current accounts.
-- **Payments** — Deposit, withdraw and transfer funds. Filter posted transactions by ID, type or UTC date, export selected rows to CSV, and see monthly activity.
-- **Fixed deposits** — Review the current rate, preview maturity, fund a deposit and redeem it after its due date.
-- **Loans** — Request a personal, education or home loan, select the rate and tenure, activate an approved loan and repay from the settlement account.
-- **Administrator** — Find customers, inspect accounts and transactions, review loan applications, freeze or reactivate accounts, and see bank-wide statistics.
-- **Calculators** — Compute simple interest, compound interest, fixed-deposit maturity and EMI using the same functions as the banking workflows.
+- **Customer** : Register and sign in with an email address, edit your profile, change your password, and open, inspect or close savings and current accounts.
+- **Payments** : Deposit, withdraw and transfer funds. Filter posted transactions by ID, type or UTC date, export selected rows to CSV, and see monthly activity.
+- **Fixed deposits** : Review the current rate, preview maturity, fund a deposit and redeem it after its due date.
+- **Loans** : Request a personal, education or home loan, select the rate and tenure, activate an approved loan and repay from the settlement account.
+- **Administrator** : Find customers, inspect accounts and transactions, review loan applications, freeze or reactivate accounts, and see bank-wide statistics.
+- **Calculators** : Compute simple interest, compound interest, fixed-deposit maturity and EMI using the same functions as the banking workflows.
 
 ## Build and run
 
